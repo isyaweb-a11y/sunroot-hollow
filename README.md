@@ -1,5 +1,6 @@
 # 🌻 Sunroot Hollow — a gardening game
 
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
 [![Rank](https://make.fun/badge/best-gardening-game-20261201-2200/isyaweb-a11y/sunroot-hollow/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
 [![Reward](https://make.fun/badge/best-gardening-game-20261201-2200/isyaweb-a11y/sunroot-hollow/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200)
 
